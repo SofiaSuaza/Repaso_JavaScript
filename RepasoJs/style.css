@@ -1,0 +1,1811 @@
+body.-inicio {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+    font-family: 'Helvetica Nueue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body.-inicio::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 103, 155, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(34, 197, 94, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* HEADER */
+header.-inicio {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    color: #fff;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 18px 40px;
+    box-shadow: 
+        0 4px 32px rgba(15, 23, 42, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+header.-inicio::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+}
+
+header.-inicio .logo-texto {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 50%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+header.-inicio nav {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+header.-inicio a {
+    color: #cbd5e0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 16px;
+    position: relative;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+header.-inicio a::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(99, 179, 237, 0.2) 50%, 
+        transparent 100%);
+    transition: left 0.5s ease;
+}
+
+header.-inicio a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 1px;
+}
+
+header.-inicio a:hover {
+    color: #f8fafc;
+    background: rgba(99, 179, 237, 0.1);
+    transform: translateY(-1px);
+}
+
+header.-inicio a:hover::before {
+    left: 100%;
+}
+
+header.-inicio a:hover::after {
+    width: 80%;
+}
+
+/* CONTENIDO */
+main.-inicio {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+/* CAJA INFORMATIVA */
+.info-box {
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 20px;
+    box-shadow: 
+        0 12px 40px rgba(99, 179, 237, 0.2),
+        0 4px 16px rgba(168, 85, 247, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.info-box::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.info-box h1 {
+    margin: 0 0 16px 0;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.8) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.info-box p {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 500;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    opacity: 0.95;
+}
+
+/* CAJAS */
+section.-inicio {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 
+        0 8px 32px rgba(15, 23, 42, 0.08),
+        0 2px 8px rgba(15, 23, 42, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+section.-inicio::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section.-inicio::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(99, 179, 237, 0.03) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+section.-inicio:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 
+        0 16px 64px rgba(15, 23, 42, 0.12),
+        0 8px 32px rgba(99, 179, 237, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    border-color: rgba(99, 179, 237, 0.3);
+}
+
+section.-inicio:hover::before {
+    left: 0;
+}
+
+section.-inicio:hover::after {
+    opacity: 1;
+}
+
+h2.-inicio {
+    margin-top: 0;
+    font-size: 26px;
+    background: linear-gradient(135deg, #9bb3db 0%, #5d98f0bb 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    padding-bottom: 12px;
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+h2.-inicio::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    border-radius: 2px;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { transform: scaleX(1); opacity: 0.8; }
+    50% { transform: scaleX(1.2); opacity: 1; }
+}
+
+h3.-inicio {
+    color: #475569;
+    line-height: 1.7;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+/* EFECTOS Y ELEMENTOS ADICIONALES */
+section.-inicio p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+section.-inicio a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 2px 0;
+}
+
+section.-inicio a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: width 0.3s ease;
+}
+
+section.-inicio a:hover {
+    color: #1d4ed8;
+    transform: translateX(2px);
+}
+
+section.-inicio a:hover::after {
+    width: 100%;
+}
+
+/* ENLACES "VER EJEMPLO" */
+.example-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 16px rgba(59, 130, 246, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.example-link::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.2) 50%, 
+        transparent 100%);
+    transition: left 0.6s ease;
+}
+
+.example-link:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+}
+
+.example-link:hover::before {
+    left: 100%;
+}
+
+.example-link::after {
+    content: "→";
+    margin-left: 4px;
+    transition: transform 0.3s ease;
+}
+
+.example-link:hover::after {
+    transform: translateX(3px);
+}
+
+/* ELEMENTOS FLOTANTES DECORATIVOS */
+section.-inicio:nth-child(odd) {
+    animation: float 6s ease-in-out infinite;
+}
+
+section.-inicio:nth-child(even) {
+    animation: float 6s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    header.-inicio {
+        padding: 15px 20px;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    header.-inicio nav {
+        gap: 20px;
+        justify-content: center;
+    }
+    
+    main.-inicio {
+        margin: 20px auto;
+        gap: 20px;
+    }
+    
+    section.-inicio {
+        padding: 24px;
+    }
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #cbd5e0;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(99, 179, 237, 0.6) 20%, 
+        rgba(240, 236, 243, 0.664) 50%,
+        rgba(49, 48, 49, 0.6) 80%, 
+        transparent 100%);
+}
+
+footer::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 200%;
+    background: radial-gradient(90deg, 
+        transparent 0%, 
+        rgba(99, 179, 237, 0.6) 20%, 
+        rgba(240, 236, 243, 0.664) 50%,
+        rgba(49, 48, 49, 0.6) 80%, 
+        transparent 100%);
+    pointer-events: none;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-content h3 {
+    margin: 0 0 12px 0;
+    font-size: 20px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer-content p {
+    margin: 0 0 20px 0;
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #63b3ed, #a855f7);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 1px;
+}
+
+.footer-links a:hover {
+    color: #f8fafc;
+    background: rgba(99, 179, 237, 0.1);
+}
+
+.footer-links a:hover::after {
+    width: 80%;
+}
+
+.footer-divider {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, #63b3ed, #a855f7, #ec4899);
+    margin: 24px auto;
+    border-radius: 1px;
+    opacity: 0.6;
+}
+
+.footer-bottom {
+    font-size: 14px;
+    opacity: 0.6;
+    margin-top: 20px;
+}
+
+
+
+/* CALLBACK */
+body.-cb {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+    font-family: 'Helvetica Nueue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body.-cb::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 103, 155, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(34, 197, 94, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* CONTENIDO */
+main.-cb {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+/* CAJAS */
+section.-cb {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 
+        0 8px 32px rgba(15, 23, 42, 0.08),
+        0 2px 8px rgba(15, 23, 42, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+section.-cb::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section.-cb::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(99, 179, 237, 0.03) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+section.-cb:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 
+        0 16px 64px rgba(15, 23, 42, 0.12),
+        0 8px 32px rgba(99, 179, 237, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    border-color: rgba(99, 179, 237, 0.3);
+}
+
+section.-cb:hover::before {
+    left: 0;
+}
+
+section.-cb:hover::after {
+    opacity: 1;
+}
+
+h2.-cb {
+    margin-top: 0;
+    font-size: 26px;
+    background: linear-gradient(135deg, #9bb3db 0%, #5d98f0bb 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    padding-bottom: 12px;
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+h2.-cb::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    border-radius: 2px;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { transform: scaleX(1); opacity: 0.8; }
+    50% { transform: scaleX(1.2); opacity: 1; }
+}
+
+h3.-cb {
+    color: #475569;
+    line-height: 1.7;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+/* EFECTOS Y ELEMENTOS ADICIONALES */
+section.-cb p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+section.-cb a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 2px 0;
+}
+
+section.-cb a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: width 0.3s ease;
+}
+
+section.-cb a:hover {
+    color: #1d4ed8;
+    transform: translateX(2px);
+}
+
+section.-cb a:hover::after {
+    width: 100%;
+}
+
+/* ELEMENTOS FLOTANTES DECORATIVOS */
+section.-cb:nth-child(odd) {
+    animation: float 6s ease-in-out infinite;
+}
+
+section.-cb:nth-child(even) {
+    animation: float 6s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
+
+/* ESTILOS PARA FORMULARIOS */
+section.-cb form {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+section.-cb label {
+    color: #475569;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+}
+
+section.-cb input[type="text"],
+section.-cb input[type="number"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid rgba(226, 232, 240, 0.8);
+    border-radius: 10px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+section.-cb input[type="text"]:focus,
+section.-cb input[type="number"]:focus {
+    outline: none;
+    border-color: #9bb3db;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 
+        0 4px 16px rgba(99, 179, 237, 0.15),
+        0 0 0 3px rgba(155, 179, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+section.-cb input[readonly] {
+    background: rgba(241, 245, 249, 0.8);
+    color: #64748b;
+    cursor: not-allowed;
+    border-color: rgba(203, 213, 225, 0.6);
+}
+
+section.-cb button {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 16px rgba(99, 179, 237, 0.2);
+    position: relative;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+section.-cb button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.2) 50%, 
+        transparent 100%);
+    transition: left 0.6s ease;
+}
+
+section.-cb button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 24px rgba(99, 179, 237, 0.3);
+}
+
+section.-cb button:hover::before {
+    left: 100%;
+}
+
+section.-cb button:active {
+    transform: translateY(-1px) scale(0.98);
+    transition: all 0.1s ease;
+}
+
+section.-cb p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 16px 0 8px 0;
+    font-weight: 500;
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    main.-cb {
+        margin: 20px auto;
+        gap: 20px;
+    }
+    
+    section.-cb {
+        padding: 24px;
+    }
+    
+    section.-cb form {
+        gap: 16px;
+    }
+    
+    section.-cb input[type="text"],
+    section.-cb input[type="number"] {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    section.-cb button {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}
+
+/* FUNCIÓN FLECHA */
+
+body.-fn {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+    font-family: 'Helvetica Nueue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body.-fn::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 103, 155, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(34, 197, 94, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* CONTENIDO */
+main.-fn {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+/* CAJAS */
+section.-fn {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 
+        0 8px 32px rgba(15, 23, 42, 0.08),
+        0 2px 8px rgba(15, 23, 42, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+section.-fn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section.-fn::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(99, 179, 237, 0.03) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+section.-fn:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 
+        0 16px 64px rgba(15, 23, 42, 0.12),
+        0 8px 32px rgba(99, 179, 237, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    border-color: rgba(99, 179, 237, 0.3);
+}
+
+section.-fn:hover::before {
+    left: 0;
+}
+
+section.-fn:hover::after {
+    opacity: 1;
+}
+
+h2.-fn {
+    margin-top: 0;
+    font-size: 26px;
+    background: linear-gradient(135deg, #9bb3db 0%, #5d98f0bb 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    padding-bottom: 12px;
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+h2.-fn::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    border-radius: 2px;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { transform: scaleX(1); opacity: 0.8; }
+    50% { transform: scaleX(1.2); opacity: 1; }
+}
+
+h3.-fn {
+    color: #475569;
+    line-height: 1.7;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+/* ESTILOS PARA FORMULARIOS */
+section.-fn form {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+section.-fn label {
+    color: #475569;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+}
+
+section.-fn input[type="text"],
+section.-fn input[type="number"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid rgba(226, 232, 240, 0.8);
+    border-radius: 10px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+section.-fn input[type="text"]:focus,
+section.-fn input[type="number"]:focus {
+    outline: none;
+    border-color: #9bb3db;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 
+        0 4px 16px rgba(99, 179, 237, 0.15),
+        0 0 0 3px rgba(155, 179, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+section.-fn input[disabled] {
+    background: rgba(241, 245, 249, 0.8);
+    color: #64748b;
+    cursor: not-allowed;
+    border-color: rgba(203, 213, 225, 0.6);
+}
+
+section.-fn button {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 16px rgba(99, 179, 237, 0.2);
+    position: relative;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+section.-fn button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.2) 50%, 
+        transparent 100%);
+    transition: left 0.6s ease;
+}
+
+section.-fn button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 24px rgba(99, 179, 237, 0.3);
+}
+
+section.-fn button:hover::before {
+    left: 100%;
+}
+
+section.-fn button:active {
+    transform: translateY(-1px) scale(0.98);
+    transition: all 0.1s ease;
+}
+
+section.-fn p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 16px 0 8px 0;
+    font-weight: 500;
+}
+
+/* EFECTOS Y ELEMENTOS ADICIONALES */
+section.-fn a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 2px 0;
+}
+
+section.-fn a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: width 0.3s ease;
+}
+
+section.-fn a:hover {
+    color: #1d4ed8;
+    transform: translateX(2px);
+}
+
+section.-fn a:hover::after {
+    width: 100%;
+}
+
+/* ELEMENTOS FLOTANTES DECORATIVOS */
+section.-fn:nth-child(odd) {
+    animation: float 6s ease-in-out infinite;
+}
+
+section.-fn:nth-child(even) {
+    animation: float 6s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    main.-fn {
+        margin: 20px auto;
+        gap: 20px;
+    }
+    
+    section.-fn {
+        padding: 24px;
+    }
+    
+    section.-fn form {
+        gap: 16px;
+    }
+    
+    section.-fn input[type="text"],
+    section.-fn input[type="number"] {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    section.-fn button {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}
+
+
+/* FUNCIONES */
+
+body.-f {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+    font-family: 'Helvetica Nueue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body.-f::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 103, 155, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(34, 197, 94, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* CONTENIDO */
+main.-f {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+/* CAJAS */
+section.-f {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 
+        0 8px 32px rgba(15, 23, 42, 0.08),
+        0 2px 8px rgba(15, 23, 42, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+section.-f::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section.-f::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(99, 179, 237, 0.03) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+section.-f:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 
+        0 16px 64px rgba(15, 23, 42, 0.12),
+        0 8px 32px rgba(99, 179, 237, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    border-color: rgba(99, 179, 237, 0.3);
+}
+
+section.-f:hover::before {
+    left: 0;
+}
+
+section.-f:hover::after {
+    opacity: 1;
+}
+
+h2.-f {
+    margin-top: 0;
+    font-size: 26px;
+    background: linear-gradient(135deg, #9bb3db 0%, #5d98f0bb 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    padding-bottom: 12px;
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+h2.-f::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    border-radius: 2px;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { transform: scaleX(1); opacity: 0.8; }
+    50% { transform: scaleX(1.2); opacity: 1; }
+}
+
+h3.-f {
+    color: #475569;
+    line-height: 1.7;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+/* ESTILOS PARA FORMULARIOS */
+section.-f form {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+section.-f label {
+    color: #475569;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+}
+
+section.-f input[type="text"],
+section.-f input[type="number"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid rgba(226, 232, 240, 0.8);
+    border-radius: 10px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+section.-f input[type="text"]:focus,
+section.-f input[type="number"]:focus {
+    outline: none;
+    border-color: #9bb3db;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 
+        0 4px 16px rgba(99, 179, 237, 0.15),
+        0 0 0 3px rgba(155, 179, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+section.-f select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid rgba(226, 232, 240, 0.8);
+    border-radius: 10px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: #1e293b;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+section.-f select:focus {
+    outline: none;
+    border-color: #9bb3db;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 
+        0 4px 16px rgba(99, 179, 237, 0.15),
+        0 0 0 3px rgba(155, 179, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+section.-f select option {
+    background: rgba(255, 255, 255, 1);
+    color: #1e293b;
+    padding: 8px;
+}
+
+section.-f input[disabled] {
+    background: rgba(241, 245, 249, 0.8);
+    color: #64748b;
+    cursor: not-allowed;
+    border-color: rgba(203, 213, 225, 0.6);
+}
+
+section.-f button {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 16px rgba(99, 179, 237, 0.2);
+    position: relative;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+section.-f button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.2) 50%, 
+        transparent 100%);
+    transition: left 0.6s ease;
+}
+
+section.-f button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 24px rgba(99, 179, 237, 0.3);
+}
+
+section.-f button:hover::before {
+    left: 100%;
+}
+
+section.-f button:active {
+    transform: translateY(-1px) scale(0.98);
+    transition: all 0.1s ease;
+}
+
+section.-f p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 16px 0 8px 0;
+    font-weight: 500;
+}
+
+/* EFECTOS Y ELEMENTOS ADICIONALES */
+section.-f a {
+    color: #687d9e;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 2px 0;
+}
+
+section.-f a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: width 0.3s ease;
+}
+
+section.-f a:hover {
+    color: #6978a1;
+    transform: translateX(2px);
+}
+
+section.-f a:hover::after {
+    width: 100%;
+}
+
+/* ELEMENTOS FLOTANTES DECORATIVOS */
+section.-f:nth-child(odd) {
+    animation: float 6s ease-in-out infinite;
+}
+
+section.-f:nth-child(even) {
+    animation: float 6s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    main.-f {
+        margin: 20px auto;
+        gap: 20px;
+    }
+    
+    section.-f {
+        padding: 24px;
+    }
+    
+    section.-f form {
+        gap: 16px;
+    }
+    
+    section.-f input[type="text"],
+    section.-f input[type="number"],
+    section.-f select {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    section.-f button {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}
+
+
+
+/* PROMESAS */
+
+body.-p {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+    font-family: 'Helvetica Nueue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body.-p::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 103, 155, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(34, 197, 94, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* CONTENIDO */
+main.-p {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+/* CAJAS */
+section.-p {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 
+        0 8px 32px rgba(15, 23, 42, 0.08),
+        0 2px 8px rgba(15, 23, 42, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+section.-p::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section.-p::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(99, 179, 237, 0.03) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+section.-p:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 
+        0 16px 64px rgba(15, 23, 42, 0.12),
+        0 8px 32px rgba(99, 179, 237, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    border-color: rgba(99, 179, 237, 0.3);
+}
+
+section.-p:hover::before {
+    left: 0;
+}
+
+section.-p:hover::after {
+    opacity: 1;
+}
+
+h2.-p {
+    margin-top: 0;
+    font-size: 26px;
+    background: linear-gradient(135deg, #9bb3db 0%, #5d98f0bb 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    padding-bottom: 12px;
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+h2.-p::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    border-radius: 2px;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { transform: scaleX(1); opacity: 0.8; }
+    50% { transform: scaleX(1.2); opacity: 1; }
+}
+
+h3.-p {
+    color: #475569;
+    line-height: 1.7;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+/* ESTILOS PARA FORMULARIOS */
+section.-p form {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+section.-p label {
+    color: #475569;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+}
+
+section.-p input[type="text"],
+section.-p input[type="number"],
+section.-p input[type="password"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid rgba(226, 232, 240, 0.8);
+    border-radius: 10px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+section.-p input[type="text"]:focus,
+section.-p input[type="number"]:focus,
+section.-p input[type="password"]:focus {
+    outline: none;
+    border-color: #9bb3db;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 
+        0 4px 16px rgba(99, 179, 237, 0.15),
+        0 0 0 3px rgba(155, 179, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+section.-p input[disabled] {
+    background: rgba(241, 245, 249, 0.8);
+    color: #64748b;
+    cursor: not-allowed;
+    border-color: rgba(203, 213, 225, 0.6);
+}
+
+section.-p button {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 16px rgba(99, 179, 237, 0.2);
+    position: relative;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+section.-p button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.2) 50%, 
+        transparent 100%);
+    transition: left 0.6s ease;
+}
+
+section.-p button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 24px rgba(99, 179, 237, 0.3);
+}
+
+section.-p button:hover::before {
+    left: 100%;
+}
+
+section.-p button:active {
+    transform: translateY(-1px) scale(0.98);
+    transition: all 0.1s ease;
+}
+
+section.-p p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 16px 0 8px 0;
+    font-weight: 500;
+}
+
+/* EFECTOS Y ELEMENTOS ADICIONALES */
+section.-p a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 2px 0;
+}
+
+section.-p a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #9bb3db 0%, #565557 100%);
+    transition: width 0.3s ease;
+}
+
+section.-p a:hover {
+    color: #1d4ed8;
+    transform: translateX(2px);
+}
+
+section.-p a:hover::after {
+    width: 100%;
+}
+
+/* ELEMENTOS FLOTANTES DECORATIVOS */
+section.-p:nth-child(odd) {
+    animation: float 6s ease-in-out infinite;
+}
+
+section.-p:nth-child(even) {
+    animation: float 6s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    main.-p {
+        margin: 20px auto;
+        gap: 20px;
+    }
+    
+    section.-p {
+        padding: 24px;
+    }
+    
+    section.-p form {
+        gap: 16px;
+    }
+    
+    section.-p input[type="text"],
+    section.-p input[type="number"],
+    section.-p input[type="password"] {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    section.-p button {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso JS - Callback</title>
+    <!-- CSS está en la carpeta raíz -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="-cb">
+<header class="-inicio">
+    <div class="logo-texto">REPASO JS - CALLBACK</div>
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../Funciones/funciones.html">Funciones</a>
+        <a href="../Funcion_Flecha/Funcion_Flecha.html">Función Flecha</a>
+        <a href="../Promesas/index.html">Promesas</a>
+    </nav>
+</header>
+
+<main class="-cb">
+    <section class="-cb">
+        <h2 class="-cb">Calcular compra con IVA</h2>
+        <form>
+            <label for="producto">Producto:</label>
+            <input type="text" id="producto" required>
+
+            <label for="precio">Precio:</label>
+            <input type="number" id="precio" required>
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad" required>
+
+            <label for="iva">IVA:</label>
+            <input type="text" readonly id="iva">
+
+            <label for="total">Total:</label>
+            <input type="text" readonly id="total">
+
+            <button type="button" id="calcular">Calcular</button>
+        </form>
+    </section>
+
+    <section class="-cb">
+        <h2 class="-cb">Calcular edad:</h2>
+        <form>
+            <label for="ano">Año de Nacimiento:</label>
+            <input type="number" id="ano">
+            <button type="button" id="edad">Calcular Edad</button>
+            <p>Edad: </p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <h3>Repaso JavaScript</h3>
+        <p>Aprende y repasa los conceptos fundamentales de JavaScript moderno: funciones, callbacks, promesas y más.</p>
+        
+        <div class="footer-links">
+            <a href="../Funciones/funciones.html">Funciones</a>
+            <a href="../Funcion_Flecha/Funcion_Flecha.html">Función Flecha</a>
+            <a href="./callback.html">Callback</a>
+            <a href="../Promesas/index.html">Promesas</a>
+        </div>
+
+        <div class="footer-divider"></div>
+        
+        <div class="footer-bottom">
+            © 2025 Repaso JavaScript — Sofía Suaza.
+        </div>
+    </div>
+</footer>
+
+<!-- Script en la misma carpeta que este HTML -->
+<script src="./scripts.js"></script>
+</body>
+</html>
+

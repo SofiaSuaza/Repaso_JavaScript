@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso JS - Funciones</title>
+    <!-- CSS global que está en la carpeta raíz -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="-f">
+
+<header class="-inicio">
+    <div class="logo-texto">REPASO JS - FUNCIONES</div>
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../Funcion_Flecha/Funcion_Flecha.html">Función Flecha</a>
+        <a href="../callback/callback.html">Callback</a>
+        <a href="../Promesas/index.html">Promesas</a>
+    </nav>
+</header>
+
+<main class="-f">
+    <section class="-f">
+        <form>
+            <h2 class="-f">Mostrar texto ingresado</h2>
+            <input type="text" id="miInput" placeholder="Escribe algo aquí..">
+            <button type="button" onclick="saludar()" id="boton">Mostrar resultado</button>
+            <p id="resultado"></p>
+        </form>
+    </section>
+
+    <section class="-f">
+        <h2 class="-f">Calculadora</h2>
+        <form>
+            <input type="number" id="n1" placeholder="Ingresa un número">
+            <input type="number" id="n2" placeholder="Ingresa un número">
+            <select id="operacion">
+                <option value="sumar">Sumar</option>
+                <option value="restar">Restar</option>
+                <option value="multiplicar">Multiplicar</option>
+                <option value="dividir">Dividir</option>
+            </select>
+            <button onclick="calcular()" type="button">Calcular</button>
+            <p id="resultadoCalculadora"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <h3>Repaso JavaScript</h3>
+        <p>Aprende y repasa los conceptos fundamentales de JavaScript moderno: funciones, callbacks, promesas y más.</p>
+        
+        <div class="footer-links">
+            <a href="../Funciones/index.html">Funciones</a>
+            <a href="../Funcion_Flecha/Funcion_Flecha.html">Función Flecha</a>
+            <a href="../callback/callback.html">Callback</a>
+            <a href="../Promesas/index.html">Promesas</a>
+        </div>
+
+        <div class="footer-divider"></div>
+        
+        <div class="footer-bottom">
+            © 2025 Repaso JavaScript — Sofía Suaza.
+        </div>
+    </div>
+</footer>
+
+<!-- JS local que está en la misma carpeta -->
+<script src="./Funciones.js"></script>
+</body>
+</html>
+
